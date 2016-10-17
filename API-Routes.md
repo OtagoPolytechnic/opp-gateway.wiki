@@ -6,10 +6,14 @@
 |Yes |Create  |Create new gradebook|paper_instance_id|POST /gradebooks/|Returns existing or new gradebook|
 |No  |Retrieve|Get gradebook by gradebook id|gradebook_id|GET /gradebooks/{gradebook}|Returns gradebook if it exists|
 
-
 ##Checkpoints
 |Done|CRUD    |Description     |Required info     |API route     |Conditions/notes     |
 |----|--------|----------------|------------------|--------------|---------------------|
 |Yes |Create  |Create checkpoint for a gradebook|Date, weight and gradebook_id|POST /gradebooks/{gradebook}/checkpoints|None|
 |Yes |Retrieve|Get all checkpoints for a given gradebook|gradebook_id|GET /gradebooks/{gradebook}/checkpoints|None|
-|Yes |Create  |Assign a mark to a checkpoint for a user|Checkpoint, score and user_id|POST /checkpoints/{checkpoint}|400 If already exists|
+
+##Checkpoint_user (student scores)
+|Done|CRUD    |Description     |Required info     |API route     |Conditions/notes     |
+|----|--------|----------------|------------------|--------------|---------------------|
+|Yes |Create  |Assign a score to a checkpoint for a user|Checkpoint, score and user_id|POST /checkpoints/{checkpoint}|400 If already exists|
+|Yes |Delete |Delete a score for a user in a given checkpoint|Checkpoint and user_id| DELETE /checkpoints/{checkpoint}|404 if score doesn't not exist already|
