@@ -9,8 +9,9 @@
 ##Checkpoints
 |Done|CRUD    |Description     |Required info     |API route     |Returns     |Conditions/notes     |
 |----|--------|----------------|------------------|--------------|------------|---------------------|
-|Yes |Create  |Create checkpoint for a gradebook|Date, weight and gradebook_id|POST /gradebooks/{gradebook}/checkpoints|New checkpoint|None|
+|Yes |Create  |Create checkpoint for a gradebook|name, weight, total, date and gradebook_id|POST /gradebooks/{gradebook}/checkpoints|New checkpoint|None|
 |Yes |Retrieve|Get all checkpoints for a given gradebook|gradebook_id|GET /gradebooks/{gradebook}/checkpoints|All checkpoints|None|
+|No  |Update  |Edit values of an existing checkpoint|checkpoint_id and at least one of name, weight, total, date|PATCH /checkpoints/{checkpoint}|200 for success, 400 for invalid data, 404 if checkpoint doesn't exist||
 
 ##Checkpoint_user (student scores)
 |Done|CRUD    |Description     |Required info     |API route     |Returns     |Conditions/notes     |
