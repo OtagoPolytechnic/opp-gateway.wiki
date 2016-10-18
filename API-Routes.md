@@ -3,7 +3,7 @@
 ##Gradebooks
 |Done|CRUD    |Description     |Required info     |API route     |Conditions/notes     |
 |----|--------|----------------|------------------|--------------|---------------------|
-|Yes |Create  |Create new gradebook|paper_instance_id|POST /gradebooks/|Returns existing or new gradebook|
+|Yes |Create  |Create new gradebook|paper_instance_id|POST /gradebooks/|Returns 400 if gradebook already exists, otherwise new gradebook|
 |No  |Retrieve|Get gradebook by gradebook id|gradebook_id|GET /gradebooks/{gradebook}|Returns gradebook if it exists|
 
 ##Checkpoints
