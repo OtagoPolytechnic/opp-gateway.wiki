@@ -17,4 +17,5 @@
 |Done|CRUD    |Description     |Required info     |API route     |Returns     |Conditions/notes     |
 |----|--------|----------------|------------------|--------------|------------|---------------------|
 |Yes |Create  |Assign a score to a checkpoint for a user|Checkpoint, score and user_id|POST /checkpoints/{checkpoint}|400 If already exists||
-|Yes |Delete |Delete a score for a user in a given checkpoint|Checkpoint and user_id| DELETE /checkpoints/{checkpoint}|404 if score doesn't not exist already||
+|Yes |Delete |Delete a score for a user in a given checkpoint|Checkpoint and user_id|DELETE /checkpoints/{checkpoint}|404 if score doesn't not exist already||
+|No |Update  |Change an existing student score|Checkpoint, user_id and new score|PATCH /checkpoints/{checkpoint}|404 if checkpoint_user doesn't exist, 200 if successful||
