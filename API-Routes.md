@@ -21,4 +21,4 @@
 |----|--------|----------------|------------------|--------------|------------|---------------------|
 |Yes |Create  |Assign a score to a checkpoint for a user|Checkpoint, score and user_id|POST /scores/{checkpoint}|400 If already exists, 201 if successful||
 |Yes |Delete |Delete a score for a user in a given checkpoint|Checkpoint and user_id|DELETE /scores/{checkpoint}|404 if score doesn't not exist already||
-|No |Update  |Change an existing student score|Checkpoint, user_id and new score|PATCH /scores/{checkpoint}|404 if checkpoint_user doesn't exist, 200 if successful||
+|Yes |Update  |Change an existing student score|Checkpoint, user_id and new score|PATCH /scores/{checkpoint}|404 if checkpoint_user doesn't exist(score for that user), 200 if successful|Laravel captures error for invalid checkpoint|
