@@ -4,7 +4,7 @@
 |Done|CRUD    |Description     |Required info     |API route     |Returns     |Conditions/notes     |
 |----|--------|----------------|------------------|--------------|------------|---------------------|
 |Yes |Create  |Create new gradebook|paper_instance_id|POST /gradebooks/|Returns 400 if gradebook already exists, otherwise new gradebook||
-|No  |Retrieve|Get gradebook by gradebook id|gradebook_id|GET /gradebooks/{gradebook}|Returns gradebook if it exists||
+|No  |Retrieve|Get gradebook by gradebook id|gradebook_id|GET /gradebooks/{gradebook}|Returns gradebook if it exists, 404 exception is not caught(Laravel error)||
 
 ##Checkpoints
 |Done|CRUD    |Description     |Required info     |API route     |Returns     |Conditions/notes     |
