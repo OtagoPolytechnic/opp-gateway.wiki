@@ -22,3 +22,10 @@
 |Yes |Create  |Assign a score to a checkpoint for a user|Checkpoint, score and user_id|POST /scores/{checkpoint}|400 If already exists, 201 if successful||
 |Yes |Delete |Delete a score for a user in a given checkpoint|Checkpoint and user_id|DELETE /scores/{checkpoint}|404 if score doesn't not exist already||
 |Yes |Update  |Change an existing student score|Checkpoint, user_id and new score|PATCH /scores/{checkpoint}|404 if checkpoint_user doesn't exist(score for that user), 200 if successful|Laravel captures error for invalid checkpoint|
+
+
+##Paperinstances
+|Done|CRUD    |Description     |Required info     |API route     |Returns     |Conditions/notes     |
+|----|--------|----------------|------------------|--------------|------------|---------------------|
+|Yes |Retrieve|Get all students in a paperInstance|PaperInstance|paper-instances/{paperInstance}/students|List of students|Does not check that there is any student groups, just returns null list if that is the case|
+|Yes |Retrieve|Get all lecturers for a given paperInstance|PaperInstance|paper-instances/{paperInstance}/lecturers|List of lecturers|Lecturer group must exist(database constraints) so no check to see if it is there|
