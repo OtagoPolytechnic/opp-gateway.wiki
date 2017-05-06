@@ -1,14 +1,14 @@
-#Create Use Cases here for planning API Routes
+# Create Use Cases here for planning API Routes
 
-##Student
+## Student
 |CRUD|Description |Required info |API route |Conditions |
 |----|------------|--------------|----------|-----------|
 |Retrieve|Student wishes to view all of their checkpoints for a given paper|user_id, paper_id|GET /checkpoints/paper/{paper_id}|Student is actually enrolled in that paper|
 |Retrieve|Student wishes to see all papers they are enrolled in|user_id|GET /papers|None|
 
-##Lecturer
-###Gradebooks
-####Condition on user being a lecturer
+## Lecturer
+### Gradebooks
+#### Condition on user being a lecturer
 |CRUD|Description |Required info |API route |Conditions |
 |----|------------|--------------|----------|-----------|
 |Create|Create a gradebook for a given paperInstance|user_id,paperinstance_id|POST /gradebooks/|Gradebook doesn't already exist|
@@ -17,7 +17,7 @@
 |Update|No details in a gradebook to change|None|None|None|
 |Delete|Remove a particular gradebook|gradebook_id|DELETE /gradebook|Only included for completeness
 
-###Checkpoints
+### Checkpoints
 |CRUD|Description |Required info |API route |Conditions |
 |----|------------|--------------|----------|-----------|
 |Create|Create a new checkpoint|gradebook_id, weight, date|/POST /checkpoints|None|
